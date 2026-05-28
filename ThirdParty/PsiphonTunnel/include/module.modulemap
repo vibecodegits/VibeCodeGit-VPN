@@ -1,0 +1,4 @@
+module PsiphonTunnel {
+  header "libpsiphontunnel.h"
+  export *
+}

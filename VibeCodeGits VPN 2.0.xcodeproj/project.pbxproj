@@ -1,0 +1,648 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A1C0D48A65F42D3A81C9E50 /* DNSRelayNative.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1C0D47A65F42D3A81C9E50 /* DNSRelayNative.swift */; };
+		2B8E8490C70C9153533F2360 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0914E544CBCF4DA15BB00096 /* Foundation.framework */; };
+		44A5D2F92F0A4CB5A52D91BB /* GooseRelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A5D2F82F0A4CB5A52D91BB /* GooseRelay.swift */; };
+		4B8A6F6E9D1A4EB9A8F728A1 /* PsiphonRelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B8A6F6D9D1A4EB9A8F728A1 /* PsiphonRelay.swift */; };
+		6A9256D7438355104407A36C /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF85F378082715219740D95 /* PacketTunnelProvider.swift */; };
+		B8697458B9BA4C7339549064 /* PacketTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0D041A74463D2C8E5B45E8C7 /* PacketTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EE514ECC1AF033C728516A6D /* SwiftyXrayKit in Frameworks */ = {isa = PBXBuildFile; productRef = D83CFDE7957E89FCCC9B362E /* SwiftyXrayKit */; };
+		F0E7C1D7137543AE82D78844 /* ProviderProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 368DB9860CE124E7133CD0F3 /* ProviderProfile.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6D1ACBD85DF66560298BD93F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA278C5F2FA5C34400E68BAD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51B4A5263A8CB87E2AE6941C;
+			remoteInfo = PacketTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8CB0E31106D1B71944D4AD04 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B8697458B9BA4C7339549064 /* PacketTunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0914E544CBCF4DA15BB00096 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		0D041A74463D2C8E5B45E8C7 /* PacketTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PacketTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A1C0D47A65F42D3A81C9E50 /* DNSRelayNative.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DNSRelayNative.swift; sourceTree = "<group>"; };
+		368DB9860CE124E7133CD0F3 /* ProviderProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProviderProfile.swift; sourceTree = "<group>"; };
+		44A5D2F82F0A4CB5A52D91BB /* GooseRelay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GooseRelay.swift; sourceTree = "<group>"; };
+		4B8A6F6D9D1A4EB9A8F728A1 /* PsiphonRelay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PsiphonRelay.swift; sourceTree = "<group>"; };
+		6B648A306DE9255CB8F116A1 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8FF85F378082715219740D95 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		A632D16BE1A2166230F7A340 /* PacketTunnel.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = PacketTunnel.entitlements; sourceTree = "<group>"; };
+		EA278C672FA5C34400E68BAD /* VibeCodeGits VPN 2.0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "VibeCodeGits VPN 2.0.app"; path = VibeCodeGit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EA278C692FA5C34400E68BAD /* VibeCodeGits VPN 2.0 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "VibeCodeGits VPN 2.0";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BE97AE20A33C7240C9BE048B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B8E8490C70C9153533F2360 /* Foundation.framework in Frameworks */,
+				EE514ECC1AF033C728516A6D /* SwiftyXrayKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA278C642FA5C34400E68BAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		189C5F7FBAC7AAC7550052E0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				97C6A3A7E85419DB86E92014 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6EA6024332875EBBD7FE7656 /* PacketTunnel */ = {
+			isa = PBXGroup;
+			children = (
+				368DB9860CE124E7133CD0F3 /* ProviderProfile.swift */,
+				8FF85F378082715219740D95 /* PacketTunnelProvider.swift */,
+				44A5D2F82F0A4CB5A52D91BB /* GooseRelay.swift */,
+				2A1C0D47A65F42D3A81C9E50 /* DNSRelayNative.swift */,
+				4B8A6F6D9D1A4EB9A8F728A1 /* PsiphonRelay.swift */,
+				6B648A306DE9255CB8F116A1 /* Info.plist */,
+				A632D16BE1A2166230F7A340 /* PacketTunnel.entitlements */,
+			);
+			path = PacketTunnel;
+			sourceTree = "<group>";
+		};
+		97C6A3A7E85419DB86E92014 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				0914E544CBCF4DA15BB00096 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		EA278C5E2FA5C34400E68BAD = {
+			isa = PBXGroup;
+			children = (
+				EA278C692FA5C34400E68BAD /* VibeCodeGits VPN 2.0 */,
+				EA278C682FA5C34400E68BAD /* Products */,
+				189C5F7FBAC7AAC7550052E0 /* Frameworks */,
+				6EA6024332875EBBD7FE7656 /* PacketTunnel */,
+			);
+			sourceTree = "<group>";
+		};
+		EA278C682FA5C34400E68BAD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EA278C672FA5C34400E68BAD /* VibeCodeGits VPN 2.0.app */,
+				0D041A74463D2C8E5B45E8C7 /* PacketTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		51B4A5263A8CB87E2AE6941C /* PacketTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5D68A6188554E1E3F4586BCF /* Build configuration list for PBXNativeTarget "PacketTunnel" */;
+			buildPhases = (
+				5B1D5A22556F483693C9BCD0 /* Sources */,
+				BE97AE20A33C7240C9BE048B /* Frameworks */,
+				4E3F31C927414BA51CA33FFE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PacketTunnel;
+			packageProductDependencies = (
+				D83CFDE7957E89FCCC9B362E /* SwiftyXrayKit */,
+			);
+			productName = PacketTunnel;
+			productReference = 0D041A74463D2C8E5B45E8C7 /* PacketTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EA278C662FA5C34400E68BAD /* VibeCodeGits VPN 2.0 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA278C722FA5C34500E68BAD /* Build configuration list for PBXNativeTarget "VibeCodeGits VPN 2.0" */;
+			buildPhases = (
+				EA278C632FA5C34400E68BAD /* Sources */,
+				EA278C642FA5C34400E68BAD /* Frameworks */,
+				EA278C652FA5C34400E68BAD /* Resources */,
+				8CB0E31106D1B71944D4AD04 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1F93EB2A553A1E5CFF469EE1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EA278C692FA5C34400E68BAD /* VibeCodeGits VPN 2.0 */,
+			);
+			name = "VibeCodeGits VPN 2.0";
+			productName = "VibeCodeGits VPN 2.0";
+			productReference = EA278C672FA5C34400E68BAD /* VibeCodeGits VPN 2.0.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA278C5F2FA5C34400E68BAD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					EA278C662FA5C34400E68BAD = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+				};
+			};
+			buildConfigurationList = EA278C622FA5C34400E68BAD /* Build configuration list for PBXProject "VibeCodeGits VPN 2.0" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EA278C5E2FA5C34400E68BAD;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1B0494BFC30DFA182C8F5E01 /* XCRemoteSwiftPackageReference "SwiftyXrayKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EA278C682FA5C34400E68BAD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EA278C662FA5C34400E68BAD /* VibeCodeGits VPN 2.0 */,
+				51B4A5263A8CB87E2AE6941C /* PacketTunnel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4E3F31C927414BA51CA33FFE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA278C652FA5C34400E68BAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5B1D5A22556F483693C9BCD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0E7C1D7137543AE82D78844 /* ProviderProfile.swift in Sources */,
+				6A9256D7438355104407A36C /* PacketTunnelProvider.swift in Sources */,
+				44A5D2F92F0A4CB5A52D91BB /* GooseRelay.swift in Sources */,
+					2A1C0D48A65F42D3A81C9E50 /* DNSRelayNative.swift in Sources */,
+				4B8A6F6E9D1A4EB9A8F728A1 /* PsiphonRelay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA278C632FA5C34400E68BAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1F93EB2A553A1E5CFF469EE1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PacketTunnel;
+			target = 51B4A5263A8CB87E2AE6941C /* PacketTunnel */;
+			targetProxy = 6D1ACBD85DF66560298BD93F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C7443B0F0F2EE7766EE73594 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/PacketTunnel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+					HEADER_SEARCH_PATHS = (
+						"$(inherited)",
+					);
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					LD_RUNPATH_SEARCH_PATHS = (
+						"$(inherited)",
+						"@executable_path/Frameworks",
+						"@executable_path/../../Frameworks",
+					);
+					LIBRARY_SEARCH_PATHS = (
+						"$(inherited)",
+					);
+				MARKETING_VERSION = 1.0;
+					OTHER_LDFLAGS = (
+						"$(inherited)",
+						"-framework",
+						CoreFoundation,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vibecodegit.vpn.PacketTunnel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+					SWIFT_INCLUDE_PATHS = (
+						"$(inherited)",
+					);
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E30D2A0842D152F326A3E12D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/PacketTunnel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+					HEADER_SEARCH_PATHS = (
+						"$(inherited)",
+					);
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					LD_RUNPATH_SEARCH_PATHS = (
+						"$(inherited)",
+						"@executable_path/Frameworks",
+						"@executable_path/../../Frameworks",
+					);
+					LIBRARY_SEARCH_PATHS = (
+						"$(inherited)",
+					);
+				MARKETING_VERSION = 1.0;
+					OTHER_LDFLAGS = (
+						"$(inherited)",
+						"-framework",
+						CoreFoundation,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vibecodegit.vpn.PacketTunnel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+					SWIFT_INCLUDE_PATHS = (
+						"$(inherited)",
+					);
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EA278C702FA5C34500E68BAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EA278C712FA5C34500E68BAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EA278C732FA5C34500E68BAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "VibeCodeGits VPN 2.0/VibeCodeGits VPN 2.0.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VibeCodeGit;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/MasterDNS/include",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/MasterDNS/lib/ios-arm64",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lmasterdns",
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vibecodegit.vpn;
+				PRODUCT_NAME = VibeCodeGit;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INCLUDE_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/MasterDNS/include",
+				);
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EA278C742FA5C34500E68BAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "VibeCodeGits VPN 2.0/VibeCodeGits VPN 2.0.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VibeCodeGit;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/MasterDNS/include",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/MasterDNS/lib/ios-arm64",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lmasterdns",
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vibecodegit.vpn;
+				PRODUCT_NAME = VibeCodeGit;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INCLUDE_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/MasterDNS/include",
+				);
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5D68A6188554E1E3F4586BCF /* Build configuration list for PBXNativeTarget "PacketTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E30D2A0842D152F326A3E12D /* Release */,
+				C7443B0F0F2EE7766EE73594 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA278C622FA5C34400E68BAD /* Build configuration list for PBXProject "VibeCodeGits VPN 2.0" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA278C702FA5C34500E68BAD /* Debug */,
+				EA278C712FA5C34500E68BAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA278C722FA5C34500E68BAD /* Build configuration list for PBXNativeTarget "VibeCodeGits VPN 2.0" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA278C732FA5C34500E68BAD /* Debug */,
+				EA278C742FA5C34500E68BAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1B0494BFC30DFA182C8F5E01 /* XCRemoteSwiftPackageReference "SwiftyXrayKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/dima-u/SwiftyXrayKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D83CFDE7957E89FCCC9B362E /* SwiftyXrayKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1B0494BFC30DFA182C8F5E01 /* XCRemoteSwiftPackageReference "SwiftyXrayKit" */;
+			productName = SwiftyXrayKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = EA278C5F2FA5C34400E68BAD /* Project object */;
+}

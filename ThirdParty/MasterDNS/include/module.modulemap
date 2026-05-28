@@ -1,0 +1,4 @@
+module MasterDNS {
+    header "libmasterdns.h"
+    export *
+}

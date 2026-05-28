@@ -1,0 +1,7 @@
+name = "vibecodegits-relay"
+main = "src/worker.js"
+compatibility_date = "2026-05-01"
+workers_dev = false
+routes = [
+  { pattern = "relay.example.com", custom_domain = true }
+]

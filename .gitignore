@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+build/
+DerivedData/
+Provisioning/generated/
+CloudflareWorker/.wrangler/
+node_modules/
+RustCore/target/
+*.xcuserstate
+*.xcuserdata/

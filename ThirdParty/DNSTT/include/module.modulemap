@@ -1,0 +1,4 @@
+module DNSTT {
+    header "libdnstt.h"
+    export *
+}
